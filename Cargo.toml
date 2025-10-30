@@ -1,0 +1,13 @@
+[package]
+name = "todo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rocket = "0.5.1"
+diesel = { version = "2.1.6", features = ["postgres"] }
+dotenvy = "0.15"
+
+[dependencies.rocket_db_pools]
+version = "0.2.0"
+features = ["diesel_postgres"]
